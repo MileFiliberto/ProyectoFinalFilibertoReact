@@ -1,12 +1,14 @@
 {
-  "name": "ProyectoFinalFiliberto",
+  "name": "ProyectoFinalFilibertoReact",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://MileFiliberto.github.io/ProyectoFinalFiliberto",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "seed": "node seedFirestoreAdmin.js"
+    "seed": "node seedFirestoreAdmin.js",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "firebase": "^9.23.0",
@@ -18,6 +20,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^5.0.4",
     "firebase-admin": "^11.11.1",
+    "gh-pages": "^6.3.0",
     "vite": "^5.0.0"
   }
 }
