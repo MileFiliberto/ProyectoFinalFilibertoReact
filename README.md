@@ -19,5 +19,3 @@ Para ejecutar el seed necesitarás un **service account** de Firebase (JSON):
 2. Ejecuta: `node seedFirestoreAdmin.js`
 3. Esto va a crear una colección `productos` con items de ejemplo.
 
-> Nota: NO subas `serviceAccountKey.json` a un repositorio público.
-
