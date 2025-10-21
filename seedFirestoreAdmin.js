@@ -21,7 +21,7 @@ admin.initializeApp({
 const db = admin.firestore();
 
 const products = [
-  { title: 'Remera deportiva', price: 35000, category: 'ropa', stock: 25, description: 'Remera de alta calidad', image: '' },
+  { title: 'Remera deportiva', price: 35000, category: 'ropa', stock: 25, description: 'Remera de alta calidad', image:'' },
   { title: 'Shorts deportivos', price: 25000, category: 'ropa', stock: 18, description: 'Shorts transpirables', image: '' },
   { title: 'Zapatillas running', price: 60000, category: 'electronics', stock: 10, description: 'Correr con comodidad', image: '' },
   { title: 'Auriculares inalámbricos', price: 100000, category: 'electronics', stock: 12, description: 'Sonido inmersivo', image: '' },

@@ -11,7 +11,7 @@ import Home from './pages/Home';
 export default function App(){
   return (
     <CartProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/ProyectoFinalFilibertoReact">
         <NavBar />
         <main className="container">
           <Routes>

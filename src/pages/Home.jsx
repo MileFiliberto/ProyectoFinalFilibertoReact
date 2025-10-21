@@ -1,11 +1,16 @@
-
+import React from 'react';
 import ItemListContainer from '../components/ItemListContainer';
 
-export default function Home(){
+export default function Home() {
   return (
-    <section className="home-page">
-      <h2>Bienvenido a E-Shop</h2>
+    <div className="home">
+      <h1 style={{ textAlign: 'center', margin: '20px 0' }}>
+        Bienvenidos a la tienda
+      </h1>
+
+      
       <ItemListContainer />
-    </section>
-  )
+    </div>
+  );
 }
+
